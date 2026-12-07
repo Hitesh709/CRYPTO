@@ -1,0 +1,9 @@
+{
+  "name": "crypto-recover-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public blockchain discovery dashboard and local wallet clue organizer",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
