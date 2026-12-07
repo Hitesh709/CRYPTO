@@ -1,0 +1,1 @@
+module.exports=(req,res)=>res.status(200).json({ok:true,authConfigured:!!process.env.NEON_AUTH_BASE_URL,databaseConfigured:!!process.env.DATABASE_URL});
